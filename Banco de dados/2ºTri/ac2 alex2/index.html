@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Unidades</title>
+</head>
+<body>
+    <h2>Conversor de Unidades</h2>
+    <label for="quantidade">Quantidade:</label>
+    <input type="number" id="quantidade" step="0.01">
+    <label for="origem">Unidade de origem (1 para cm, 2 para m, 3 para km):</label>
+    <input type="number" id="origem" step="1">
+    <label for="destino">Unidade de destino (1 para cm, 2 para m, 3 para km):</label>
+    <input type="number" id="destino" step="1">
+    <button onclick="converterUnidade()">Converter</button>
+    <p id="resultadoConversao"></p>
+    <script src="js/script.js"></script>
+</body>
+</html>

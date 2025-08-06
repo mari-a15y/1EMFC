@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+/* Menu fixo */
+.navbar {
+  background-color: steelblue;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+/* Hero */
+.hero {
+  background-color: lightblue;
+  padding: 60px 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+/* Cards em grade */
+.grid-container {
+  background-color: antiquewhite;
+  display: grid;
+  grid-template-columns: repeat(4, 200px);
+  justify-content: center;
+  gap: 20px;
+  padding: 30px;
+  text-align: center;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+}
+
+/* Seções de texto */
+.sessao {
+  padding: 30px;
+  text-align: center;
+}
+
+/* Lista simples */
+ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+ul li {
+  background-color: steelblue;
+  color: white;
+  margin: 5px auto;
+  padding: 8px;
+  width: 180px;
+}
+
+/* Formulário básico */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 350px;
+  margin: 20px auto;
+}
+
+input, textarea, button {
+  padding: 10px;
+  border: 1px solid #aaa;
+}
+
+button {
+  background-color: steelblue;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
